@@ -17,5 +17,9 @@ def onButtonEvent(*argv):
 2. Upload this file to the WISER µGateway 
 3. Create new job by POST `{"scripts": ["ws_smb.py.py"]}` to {{WISER IP}}/api/jobs . In the result you can find the new job id.
 4. Assigne this job id to the scene buttons by PATCH `{"job": {{job id}}}` to {{WISER IP}}/api/smartbuttons/{{buttonid}}
+## closing remark
+I'm not sure what smart buttons are. In any case, scene buttons are always smart buttons.   
 
-
+Helpful tools:
+* Postman (https://web.postman.co/) for the analysis and control of WISER
+* Node-RED (https://nodered.org/) for automate some jobs
